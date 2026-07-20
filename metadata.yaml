@@ -1,0 +1,24 @@
+##
+# GoTrust CMP — GTM Community Template Gallery metadata
+#
+# NOTE: `sha256` below is computed from this repo's copy of gotrust-cmp.tpl. GTM's Template
+# Editor may reformat the file on export (whitespace/field ordering), which would change the
+# hash. Recompute with `shasum -a 256 gotrust-cmp.tpl` against the FINAL file exported from
+# the Template Editor before submitting, and update this value if it differs.
+##
+name: "GoTrust CMP"
+homepage: "https://gotrust.tech"
+# TODO: replace with a hosted URL for INSTALLATION-GUIDE.md (e.g. a page on your docs site,
+# or the rendered file in the dedicated GitHub repo this gets submitted from) before submitting.
+documentation: "https://gotrust.tech"
+versions:
+  - version: 1
+    sha256: "62d70ed7d30a3473749998eae68766e135a93d98a2e6e08625738dc52ed0874d"
+    changeNotes: >
+      Initial release. Sets the Google Consent Mode default-denied baseline via
+      setDefaultConsentState on the Consent Initialization trigger, then loads and
+      mounts the GoTrust Consent Management Platform (CMP) banner. Supports open-ended
+      multi-tenant/on-prem base URLs, dataLayer-based error reporting, a duplicate-firing
+      guard, and Debug Mode. Categories, ___WEB_PERMISSIONS___, and ___TESTS___ format
+      cross-checked against real published templates (Didomi's GTM CMP template, Google's
+      own firestore-value-template) after an initial import error.
